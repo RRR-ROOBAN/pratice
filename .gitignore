@@ -1,0 +1,11 @@
+#python
+__pycache__/
+*.pyc
+
+#Environment
+.env
+
+#logs
+*.log
+#ide
+.vscode/
